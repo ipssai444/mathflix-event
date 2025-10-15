@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATHFLIX VINTRA 2025 | Event Registration</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            opacity: 0;
+            animation: fadeIn 1.5s ease-in-out forwards;
+        }
+        .container {
+            max-width: 900px;
+            width: 100%;
+            text-align: center;
+        }
+        .header {
+            margin-bottom: 30px;
+            animation: slideDown 1s ease-out 0.5s forwards;
+            opacity: 0;
+        }
+        .header h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        .header p {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+        .brochure-section {
+            margin-bottom: 40px;
+            animation: zoomIn 1s ease-out 1s forwards;
+            opacity: 0;
+        }
+        .brochure-image {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .brochure-image:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .registration-section {
+            background: rgba(255,255,255,0.9);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            animation: slideUp 1s ease-out 1.5s forwards;
+            opacity: 0;
+        }
+        .registration-title {
+            color: #2c3e50;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .registration-subtitle {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+        }
+        .qr-container {
+            display: inline-block;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        .qr-container:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+        }
+        .qr-code {
+            width: 200px;
+            height: 200px;
+            border-radius: 10px;
+        }
+        .register-text {
+            color: #27ae60;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-top: 15px;
+        }
+        .event-details {
+            margin-top: 20px;
+            color: #34495e;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .venue {
+            display: block;
+            margin: 10px auto 0 auto;
+            padding: 7px 18px;
+            background: #f6d365;
+            color: #8c5100;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border-radius: 22px;
+            box-shadow: 0 3px 12px rgba(230, 169, 61, 0.15);
+            max-width: 260px;
+            letter-spacing: 1px;
+        }
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        /* --- DARK BLUE BUTTON Style --- */
+        .register-btn {
+            display: inline-block;
+            margin: 25px auto 0 auto;
+            padding: 16px 34px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #fff;
+            background: linear-gradient(90deg, #052b57 30%, #305fb8 78%);
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 0 38px 10px #83a4ff88;
+            cursor: pointer;
+            letter-spacing: 1px;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+            animation: blueglow 2s infinite alternate;
+        }
+        .register-btn:hover {
+            transform: scale(1.07);
+            box-shadow: 0 0 60px 18px #305fb8bb;
+            background: linear-gradient(90deg, #305fb8 30%, #052b57 78%);
+        }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(30px);} to { opacity: 1; transform: translateY(0);} }
+        @keyframes slideDown { from { opacity: 0; transform: translateY(-30px);} to { opacity: 1; transform: translateY(0);} }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(30px);} to { opacity: 1; transform: translateY(0);} }
+        @keyframes zoomIn { from { opacity: 0; transform: scale(0.9);} to { opacity: 1; transform: scale(1);} }
+        @keyframes pulse { 0% {transform: scale(1);} 50% {transform: scale(1.05);} 100% {transform: scale(1);} }
+        @keyframes blueglow { from { box-shadow: 0 0 22px 4px #5e77ffcc; } to { box-shadow: 0 0 38px 10px #305fb8aa; } }
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header h1 { font-size: 2rem;}
+            .header p { font-size: 1rem;}
+            .registration-section { padding: 20px;}
+            .registration-title { font-size: 1.5rem;}
+            .registration-subtitle { font-size: 1rem;}
+            .qr-code { width: 160px; height: 160px;}
+        }
+        @media (max-width: 480px) {
+            body { padding: 10px;}
+            .header h1 { font-size: 1.4rem;}
+            .registration-section { padding: 13px;}
+            .qr-code { width: 110px; height: 110px;}
+            .venue { font-size: 1rem; padding: 5px 12px; }
+            .register-btn { font-size: 1rem; padding: 13px 20px;}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>MATHFLIX VINTRA 2025</h1>
+            <p>Kalasalingam Academy of Research and Education</p>
+        </div>
+        <div class="brochure-section">
+            <img src="images/MATHFLIX VINTRA.png" alt="MATHFLIX VINTRA 2025 Event Brochure" class="brochure-image" onclick="openFullscreen(this)">
+        </div>
+        <div class="registration-section">
+            <h2 class="registration-title">Event Registration</h2>
+            <p class="registration-subtitle">Scan the QR code below to register for MATHFLIX VINTRA 2025</p>
+            <div class="qr-container pulse">
+                <img src="images/registration-qr.jpg" alt="Registration QR Code" class="qr-code">
+            </div>
+            <p class="register-text">📱 Point your camera at the QR code to register instantly!</p>
+            <!-- Highlighted Registration Button -->
+            <a href="https://vintra.kalasalingam.ac.in/pages/form/registerform.php" class="register-btn" target="_blank" rel="noopener">
+                🔗 Registration Link
+            </a>
+            <div class="event-details">
+                <strong>Event Date:</strong> October 31st, 2025<br>
+                <strong>Prizes:</strong> ₹7,000 | ₹4,000 | ₹1,000<br>
+                <strong>Credits:</strong> 2 credits for all participants<br>
+                <span class="venue"><strong>Venue:</strong> 324-DSP LAB</span>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Smooth page load animation
+        window.addEventListener('load', function() {
+            document.body.style.opacity = '1';
+        });
+        // Full screen brochure view
+        function openFullscreen(img) {
+            if (img.requestFullscreen) {
+                img.requestFullscreen();
+            } else if (img.webkitRequestFullscreen) {
+                img.webkitRequestFullscreen();
+            } else if (img.msRequestFullscreen) {
+                img.msRequestFullscreen();
+            }
+        }
+        // Add click effect to QR code
+        document.addEventListener('DOMContentLoaded', function() {
+            const qrContainer = document.querySelector('.qr-container');
+            qrContainer.addEventListener('click', function() {
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => { this.style.transform = 'scale(1.05)'; }, 150);
+                setTimeout(() => { this.style.transform = 'scale(1)'; }, 300);
+            });
+        });
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.header, .brochure-section, .registration-section');
+            animatedElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
